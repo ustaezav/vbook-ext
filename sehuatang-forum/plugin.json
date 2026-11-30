@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "name": "98堂",
+    "author": "ustaezav",
+    "version": 1,
+    "source": "https://www.sehuatang.org",
+    "description": "Đọc diễn đàn 98堂 (色花堂): chủ đề, ảnh và link tải.",
+    "locale": "zh_CN",
+    "type": "forum",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "posts": "posts.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "subtitle": "98堂 đổi tên miền phụ thường xuyên",
+      "default": "https://www.sehuatang.org",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

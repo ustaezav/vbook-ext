@@ -44,7 +44,7 @@
       "name": "AliceSW",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/alicesw/plugin.zip",
-      "version": 3,
+      "version": 4,
       "source": "https://www.alicesw.com",
       "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/alicesw/icon.png",
       "description": "Đọc truyện chữ tiếng Trung trên AliceSW.",
@@ -338,6 +338,18 @@
       "description": "Xem phim online chất lượng cao tại QMH.",
       "type": "video",
       "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "98堂",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/sehuatang-forum/plugin.zip",
+      "version": 1,
+      "source": "https://www.sehuatang.org",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/sehuatang-forum/icon.png",
+      "description": "Đọc diễn đàn 98堂 (色花堂): chủ đề, ảnh và link tải.",
+      "type": "forum",
+      "locale": "zh_CN",
       "tag": "nsfw"
     },
     {
