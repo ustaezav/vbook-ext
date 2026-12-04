@@ -2,11 +2,11 @@
   "metadata": {
     "name": "DamCoNuong",
     "author": "ustaezav",
-    "version": 2,
-    "source": "https://damconuong.win",
+    "version": 3,
+    "source": "https://damconuong.cafe",
     "description": "Đọc truyện tranh trên damconuong.",
     "locale": "vi",
-    "regexp": "(https?://)?(www\\.)?damconuong\\.win/truyen/[^/]+/?$",
+    "regexp": "(https?://)?(www\\.)?damconuong\\.([a-z]{2,})/truyen/[^/]+/?$",
     "type": "comic",
     "nsfw": true
   },
@@ -21,7 +21,7 @@
   "config": {
     "DOMAIN": {
       "title": "Domain",
-      "default": "https://damconuong.win",
+      "default": "https://damconuong.cafe",
       "mode": "input",
       "format": "text"
     }
