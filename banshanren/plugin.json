@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Banshanren",
     "author": "ustaezav",
-    "version": 3,
+    "version": 4,
     "source": "https://www.banshanren.com",
     "description": "Đọc truyện chữ tiếng Trung từ 搬山人小说网 (banshanren.com)",
     "locale": "zh_CN",
@@ -11,7 +11,6 @@
     "nsfw": true
   },
   "script": {
-    "config": "thumb_settings.js",
     "home": "home.js",
     "genre": "genre.js",
     "search": "search.js",

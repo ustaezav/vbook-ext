@@ -2,7 +2,7 @@
   "metadata": {
     "name": "Cool18 Images",
     "author": "ustaezav",
-    "version": 2,
+    "version": 3,
     "source": "https://www.cool18.com/bbs",
     "description": "Xem ảnh và GIF từ diễn đàn 性趣贴图 (cool18.com)",
     "locale": "zh_CN",
@@ -24,12 +24,6 @@
       "default": "https://www.cool18.com/bbs",
       "mode": "input",
       "format": "text"
-    },
-    "PREVIEW_THUMB": {
-      "title": "Xem trước bìa (CẢNH BÁO: load chậm hơn)",
-      "subtitle": "Tải ảnh đầu của mỗi bài làm bìa trong danh sách",
-      "default": "false",
-      "mode": "toggle"
     }
   }
 }

@@ -2,10 +2,11 @@
   "metadata": {
     "name": "HaijiaoLove",
     "author": "community",
-    "version": 2,
+    "version": 4,
+    "source": "https://www.haijiaolove.xyz",
     "description": "Đọc truyện từ HaijiaoLove",
-    "locale": "zh-CN",
-    "regexp": "http://www.haijiaolove\\.[a-z]+/[a-z0-9]+/[0-9]+\\.html$",
+    "locale": "zh_CN",
+    "regexp": "(https?://)?([a-z0-9]+\\.)?haijiaolove\\.[a-z]+/[a-z0-9]+/[0-9]+\\.html",
     "type": "news",
     "nsfw": true
   },
@@ -18,6 +19,7 @@
   "config": {
     "DOMAIN": {
       "title": "Domain",
+      "default": "https://www.haijiaolove.xyz",
       "mode": "input",
       "format": "text"
     }

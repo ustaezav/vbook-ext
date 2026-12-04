@@ -1,23 +1,20 @@
 {
   "metadata": {
-    "name": "LoveCutes Videos",
+    "name": "LoveCutes",
     "author": "ustaezav",
-    "version": 4,
+    "version": 1,
     "source": "https://www.lovecutes.com",
     "regexp": "(https?://)?(www\\.)?lovecutes\\.com/vi/article/\\d+/?",
-    "description": "Xem video hậu trường trong các bộ ảnh trên LoveCutes",
+    "description": "Đọc bộ ảnh và video người đẹp, cosplay, AI beauty trên LoveCutes",
     "locale": "vi_VN",
-    "type": "video",
+    "type": "news",
     "nsfw": true
   },
   "script": {
     "home": "home.js",
     "genre": "genre.js",
     "search": "search.js",
-    "detail": "detail.js",
-    "toc": "toc.js",
-    "chap": "chap.js",
-    "track": "track.js"
+    "article": "article.js"
   },
   "config": {
     "DOMAIN": {

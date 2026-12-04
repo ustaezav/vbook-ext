@@ -1,12 +1,12 @@
 {
   "metadata": {
-    "name": "LoveCutes Images",
+    "name": "Cup2D",
     "author": "ustaezav",
-    "version": 4,
-    "source": "https://www.lovecutes.com",
-    "regexp": "(https?://)?(www\\.)?lovecutes\\.com/vi/article/\\d+/?",
-    "description": "Đọc bộ ảnh người đẹp, cosplay, AI beauty trên LoveCutes",
-    "locale": "vi_VN",
+    "version": 2,
+    "source": "https://cup2d.com",
+    "regexp": "(https?://)?(www\\.)?cup2d\\.com/[^/?#]+/?",
+    "description": "Đọc bộ ảnh cosplay, người đẹp trên Cup2D",
+    "locale": "en_US",
     "type": "comic",
     "nsfw": true
   },
@@ -21,7 +21,7 @@
   "config": {
     "DOMAIN": {
       "title": "Domain",
-      "default": "https://www.lovecutes.com",
+      "default": "https://cup2d.com",
       "mode": "input",
       "format": "text"
     }
