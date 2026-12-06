@@ -1,0 +1,30 @@
+{
+  "metadata": {
+    "name": "PornavHD",
+    "author": "ustaezav",
+    "version": 1,
+    "source": "https://pornavhd.com",
+    "description": "Xem video nhiều thể loại khác nhau.",
+    "locale": "en_US",
+    "regexp": "(https?://)?(www\\.)?pornavhd\\.com/.+",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://pornavhd.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

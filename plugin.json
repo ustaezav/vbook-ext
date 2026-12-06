@@ -329,6 +329,18 @@
       "tag": "nsfw"
     },
     {
+      "name": "PornavHD",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/pornavhd/plugin.zip",
+      "version": 1,
+      "source": "https://pornavhd.com",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/pornavhd/icon.png",
+      "description": "Xem video nhiều thể loại khác nhau.",
+      "type": "video",
+      "locale": "en_US",
+      "tag": "nsfw"
+    },
+    {
       "name": "QMH",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/qmh/plugin.zip",
@@ -470,6 +482,18 @@
       "description": "Đọc truyện chữ tiếng Trung trên XBookCN.",
       "type": "novel",
       "locale": "zh_CN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "XPINK",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/xpink-video/plugin.zip",
+      "version": 1,
+      "source": "https://xpink-video.com",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/xpink-video/icon.png",
+      "description": "Video X (Twitter) theo bảng xếp hạng.",
+      "type": "video",
+      "locale": "ja_JP",
       "tag": "nsfw"
     }
   ]

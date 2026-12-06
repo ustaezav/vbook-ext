@@ -1,0 +1,29 @@
+{
+  "metadata": {
+    "name": "XPINK",
+    "author": "ustaezav",
+    "version": 1,
+    "source": "https://xpink-video.com",
+    "description": "Video X (Twitter) theo bảng xếp hạng.",
+    "locale": "ja_JP",
+    "regexp": "(https?://)?(www\\.)?xpink-video\\.com/.+",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://xpink-video.com",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}
