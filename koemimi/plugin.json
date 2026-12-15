@@ -1,0 +1,53 @@
+{
+  "metadata": {
+    "name": "Koemimi",
+    "author": "ustaezav",
+    "version": 1,
+    "source": "https://koemimi.com",
+    "description": "Nghe audio từ koemimi.com: giọng nữ/nam/cặp đôi, nhiều ngôn ngữ, có bảng xếp hạng.",
+    "locale": "en_US",
+    "regexp": "(https?://)?(www\\.)?koemimi\\.com/.+",
+    "type": "audio",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "default": "https://koemimi.com",
+      "mode": "input",
+      "format": "text"
+    },
+    "SITE_LANG": {
+      "title": "Ngôn ngữ giao diện",
+      "subtitle": "Ngôn ngữ hiển thị của trang (không phải ngôn ngữ audio)",
+      "default": "en",
+      "values": ["en", "ja", "ko", "zh", "zh-hant"],
+      "mode": "select"
+    },
+    "AUDIO_LANG": {
+      "title": "Ngôn ngữ audio",
+      "subtitle": "Trang mặc định chỉ trả audio tiếng Anh; chọn 'all' để thấy toàn bộ nội dung",
+      "default": "all",
+      "values": ["all", "en", "ja", "ko", "zh"],
+      "mode": "select"
+    },
+    "AUDIO_GENDER": {
+      "title": "Giọng",
+      "subtitle": "Lọc theo giọng nữ / nam / cặp đôi",
+      "default": "all",
+      "values": ["all", "female", "male", "couple"],
+      "mode": "select"
+    },
+    "thread_num": 2,
+    "delay": 100
+  }
+}

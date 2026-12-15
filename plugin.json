@@ -245,6 +245,18 @@
       "tag": "nsfw"
     },
     {
+      "name": "Koemimi",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/koemimi/plugin.zip",
+      "version": 1,
+      "source": "https://koemimi.com",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/koemimi/icon.png",
+      "description": "Nghe audio từ koemimi.com: giọng nữ/nam/cặp đôi, nhiều ngôn ngữ, có bảng xếp hạng.",
+      "type": "audio",
+      "locale": "en_US",
+      "tag": "nsfw"
+    },
+    {
       "name": "LoveCutes",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/lovecutes/plugin.zip",
@@ -356,7 +368,7 @@
       "name": "98堂",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/sehuatang-forum/plugin.zip",
-      "version": 2,
+      "version": 3,
       "source": "https://www.sehuatang.org",
       "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/sehuatang-forum/icon.png",
       "description": "Đọc diễn đàn 98堂 (色花堂): chủ đề, ảnh và link tải.",
