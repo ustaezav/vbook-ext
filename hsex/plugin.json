@@ -1,0 +1,31 @@
+{
+  "metadata": {
+    "name": "Hsex",
+    "author": "ustaezav",
+    "version": 1,
+    "source": "https://hsex.icu",
+    "description": "Xem video 好色™ Tv.",
+    "locale": "zh_CN",
+    "regexp": "(https?://)?(www\\.)?hsex\\.icu/video-\\d+\\.htm.*",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "filter": "filter.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Domain",
+      "default": "https://hsex.icu",
+      "mode": "input",
+      "format": "text"
+    }
+  }
+}

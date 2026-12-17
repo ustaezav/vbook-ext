@@ -173,6 +173,18 @@
       "tag": "nsfw"
     },
     {
+      "name": "Hsex",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/hsex/plugin.zip",
+      "version": 1,
+      "source": "https://hsex.icu",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/hsex/icon.png",
+      "description": "Xem video 好色™ Tv.",
+      "type": "video",
+      "locale": "zh_CN",
+      "tag": "nsfw"
+    },
+    {
       "name": "HuangGuoAI",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/huangguoai/plugin.zip",
