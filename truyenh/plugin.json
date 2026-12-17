@@ -1,1 +1,31 @@
-{"config":{"DOMAIN":{"default":"https://truyenh.top","format":"text","mode":"input","title":"Tên miền"},"delay":500,"thread_num":2},"metadata":{"author":"ustaezav","description":"Đọc truyện H, sắc hiệp, thịt văn tiếng Việt từ truyenh.top","locale":"vi_VN","name":"Truyện H","nsfw":true,"regexp":"(https?://)?(www\\.)?truyenh\\.top/[^/]+/?","source":"https://truyenh.top","type":"novel","version":1},"script":{"chap":"chap.js","detail":"detail.js","genre":"genre.js","home":"home.js","search":"search.js","toc":"toc.js"}}
+{
+  "config": {
+    "DOMAIN": {
+      "default": "https://truyenh.top",
+      "format": "text",
+      "mode": "input",
+      "title": "Tên miền"
+    },
+    "delay": 500,
+    "thread_num": 2
+  },
+  "metadata": {
+    "author": "ustaezav",
+    "description": "Đọc truyện H, sắc hiệp, thịt văn tiếng Việt từ truyenh.top",
+    "locale": "vi_VN",
+    "name": "Truyện H",
+    "nsfw": true,
+    "regexp": "(https?://)?(www\\.)?truyenh\\.top/[^/]+/?",
+    "source": "https://truyenh.top",
+    "type": "novel",
+    "version": 2
+  },
+  "script": {
+    "chap": "chap.js",
+    "detail": "detail.js",
+    "genre": "genre.js",
+    "home": "home.js",
+    "search": "search.js",
+    "toc": "toc.js"
+  }
+}
