@@ -449,6 +449,18 @@
       "tag": "nsfw"
     },
     {
+      "name": "Truyện H",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/truyenh/plugin.zip",
+      "version": 1,
+      "source": "https://truyenh.top",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/truyenh/icon.png",
+      "description": "Đọc truyện H, sắc hiệp, thịt văn tiếng Việt từ truyenh.top",
+      "type": "novel",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
       "name": "Truyện Nung",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/truyennung/plugin.zip",
