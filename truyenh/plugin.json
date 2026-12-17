@@ -18,7 +18,7 @@
     "regexp": "(https?://)?(www\\.)?truyenh\\.top/[^/]+/?",
     "source": "https://truyenh.top",
     "type": "novel",
-    "version": 2
+    "version": 3
   },
   "script": {
     "chap": "chap.js",
