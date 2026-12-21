@@ -1,0 +1,51 @@
+{
+  "metadata": {
+    "name": "大人漫画",
+    "author": "ustaezav",
+    "version": 1,
+    "source": "https://drmh2.com",
+    "description": "Đọc truyện tranh 18+ từ drmh2.com (大人漫画)",
+    "locale": "zh_CN",
+    "regexp": "(https?://)?(www\\.)?(drmh2\\.(com|org|xyz)|drmh3\\.(com|org|xyz)|drmh5\\.com|drmh6\\.(com|org|xyz)|drmh8\\.(com|org)|19manhua\\.(com|xyz)|darenmanhua\\d*\\.(com|org|xyz)|darenmh\\.com)/comics-reading/.+",
+    "type": "comic",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "genre": "genre.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "subtitle": "Chọn tên miền phụ nếu trang chính bị chặn",
+      "default": "https://drmh2.com",
+      "values": [
+        "https://drmh2.com",
+        "https://drmh2.org",
+        "https://drmh2.xyz",
+        "https://drmh3.com",
+        "https://drmh3.org",
+        "https://drmh3.xyz",
+        "https://drmh5.com",
+        "https://drmh6.com",
+        "https://drmh6.org",
+        "https://drmh6.xyz",
+        "https://drmh8.com",
+        "https://drmh8.org",
+        "https://19manhua.com",
+        "https://19manhua.xyz",
+        "https://darenmanhua.org",
+        "https://darenmanhua.xyz",
+        "https://darenmanhua2.com",
+        "https://darenmh.com"
+      ],
+      "mode": "select"
+    },
+    "thread_num": 2,
+    "delay": 200
+  }
+}

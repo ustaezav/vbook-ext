@@ -41,6 +41,18 @@
       "tag": "nsfw"
     },
     {
+      "name": "ACG",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/acgmhaa-asmr/plugin.zip",
+      "version": 4,
+      "source": "https://www.acgmhaa.com",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/acgmhaa-asmr/icon.png",
+      "description": "Nghe ASMR và xem video từ acgmhaa.com: ASMR audio/video, album audio, short video, short drama. Tự nhận audio hay video cho từng mục, không cần đăng nhập.",
+      "type": "video",
+      "locale": "zh_CN",
+      "tag": "nsfw"
+    },
+    {
       "name": "AliceSW",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/alicesw/plugin.zip",
@@ -158,6 +170,18 @@
       "description": "Đọc truyện tranh trên damconuong.",
       "type": "comic",
       "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
+      "name": "大人漫画",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/drmh2-comic/plugin.zip",
+      "version": 1,
+      "source": "https://drmh2.com",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/drmh2-comic/icon.png",
+      "description": "Đọc truyện tranh 18+ từ drmh2.com (大人漫画)",
+      "type": "comic",
+      "locale": "zh_CN",
       "tag": "nsfw"
     },
     {
