@@ -2,9 +2,9 @@
   "metadata": {
     "name": "大人漫画",
     "author": "ustaezav",
-    "version": 1,
+    "version": 2,
     "source": "https://drmh2.com",
-    "description": "Đọc truyện tranh 18+ từ drmh2.com (大人漫画)",
+    "description": "Đọc truyện tranh từ drmh2.com (大人漫画)",
     "locale": "zh_CN",
     "regexp": "(https?://)?(www\\.)?(drmh2\\.(com|org|xyz)|drmh3\\.(com|org|xyz)|drmh5\\.com|drmh6\\.(com|org|xyz)|drmh8\\.(com|org)|19manhua\\.(com|xyz)|darenmanhua\\d*\\.(com|org|xyz)|darenmh\\.com)/comics-reading/.+",
     "type": "comic",

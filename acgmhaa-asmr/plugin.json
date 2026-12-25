@@ -2,9 +2,9 @@
   "metadata": {
     "name": "ACG",
     "author": "ustaezav",
-    "version": 4,
+    "version": 5,
     "source": "https://www.acgmhaa.com",
-    "description": "Nghe ASMR và xem video từ acgmhaa.com: ASMR audio/video, album audio, short video, short drama. Tự nhận audio hay video cho từng mục, không cần đăng nhập.",
+    "description": "Nghe ASMR và xem video từ acgmhaa.com",
     "locale": "zh_CN",
     "regexp": "(https?://)?(www\\.)?acgmhaa\\.com/(asmr|audiobook|gif|drama|hanime|circle|tags|language)(/.*)?",
     "type": "video",

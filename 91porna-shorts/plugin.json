@@ -2,7 +2,7 @@
   "metadata": {
     "name": "91Porna Shorts",
     "author": "ustaezav",
-    "version": 1,
+    "version": 2,
     "source": "https://91porna.com",
     "regexp": "(https?://)?(www\\.)?91porna\\.com/melonshort/video/[^/?#]+.*",
     "description": "Xem video ngắn (91短视频) từ 91porna.",
