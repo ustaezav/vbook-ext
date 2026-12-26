@@ -1,0 +1,36 @@
+{
+  "metadata": {
+    "name": "TwiXive Shorts",
+    "author": "ustaezav",
+    "version": 1,
+    "source": "https://twixive.net",
+    "description": "Xem video ngắn từ X/Twitter qua TwiXive: reels mới, xu hướng và bảng xếp hạng.",
+    "locale": "vi_VN",
+    "regexp": "(https?://)?(www\\.)?twixive\\.net/reels(?:[/?#].*)?",
+    "type": "video",
+    "nsfw": true
+  },
+  "script": {
+    "home": "home.js",
+    "search": "search.js",
+    "detail": "detail.js",
+    "toc": "toc.js",
+    "chap": "chap.js",
+    "track": "track.js"
+  },
+  "config": {
+    "DOMAIN": {
+      "title": "Tên miền",
+      "default": "https://twixive.net",
+      "mode": "input",
+      "format": "text"
+    },
+    "REGION": {
+      "title": "Khu vực nội dung",
+      "subtitle": "TwiXive tách bảng xếp hạng Nhật Bản và quốc tế.",
+      "default": "OTHER",
+      "values": ["OTHER", "JP"],
+      "mode": "select"
+    }
+  }
+}

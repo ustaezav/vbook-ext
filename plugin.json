@@ -498,6 +498,18 @@
       "tag": "nsfw"
     },
     {
+      "name": "TwiXive Shorts",
+      "author": "ustaezav",
+      "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/twixive-shorts/plugin.zip",
+      "version": 1,
+      "source": "https://twixive.net",
+      "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/twixive-shorts/icon.png",
+      "description": "Xem video ngắn từ X/Twitter qua TwiXive: reels mới, xu hướng và bảng xếp hạng.",
+      "type": "video",
+      "locale": "vi_VN",
+      "tag": "nsfw"
+    },
+    {
       "name": "Viet69",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/viet69/plugin.zip",
