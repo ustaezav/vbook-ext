@@ -525,10 +525,10 @@
       "name": "VLXX",
       "author": "ustaezav",
       "path": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/vlxx/plugin.zip",
-      "version": 4,
-      "source": "https://vlxx.net",
+      "version": 5,
+      "source": "https://vlxx.luxe",
       "icon": "https://raw.githubusercontent.com/ustaezav/vbook-ext/master/vlxx/icon.png",
-      "description": "Xem phim online, cập nhật liên tục. Nếu domain đổi, sửa trong config.",
+      "description": "Xem phim online, cập nhật liên tục. Tự nhận domain mới khi web đổi.",
       "type": "video",
       "locale": "vi_VN",
       "tag": "nsfw"
